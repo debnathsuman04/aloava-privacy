@@ -31,7 +31,7 @@
 [![Privacy](https://img.shields.io/badge/Media_Processing-100%25_On--Device-00C896?style=flat-square)](PRIVACY_POLICY.md)
 [![Android](https://img.shields.io/badge/Android-8.0%2B_(arm64_%7C_armv7)-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/debnathsuman04/aloava-privacy/releases)
 
-[Downloads](#-choose-your-app) • [Photo Studio](#-aloava-photo-studio-v151) • [Video Editor](#-aloava-video-editor-highlights) • [Screenshots](#screenshots) • [Comparison](#how-aloava-compares) • [Install](#installation) • [Privacy](PRIVACY_POLICY.md)
+[Downloads](#-choose-your-app) • [Photo Studio](#-aloava-photo-studio-v151) • [Video Editor](#-aloava-video-editor-highlights) • [Comparisons](#how-aloava-compares) • [Pipelines](#native-engine-pipelines) • [Install](#installation) • [Privacy](PRIVACY_POLICY.md)
 
 </div>
 
@@ -81,11 +81,11 @@ A dedicated 100% offline darkroom, multi-layer compositor, and astro/HDR studio�
   <tr>
     <td width="50%" valign="top">
       <h3>✨ Offline AI Portrait &amp; Privacy Blur</h3>
-      Bundled on-device ML Kit Face Detection &amp; Selfie Segmentation (zero internet downloads) powering face-aware skin smoothing, Eye Brighten, backlit Face Relight, and 1-tap <b>Auto-Blur All Faces</b>.
+      Bundled on-device ML Kit Face Detection &amp; Selfie Segmentation (zero internet downloads) powering face-aware bilateral skin smoothing (protects eyes &amp; lips), Eye Brighten, backlit Face Relight, and 1-tap <b>Auto-Blur All Faces</b>.
     </td>
     <td width="50%" valign="top">
       <h3>🧩 12-Layer Compositor &amp; PNG Stickers</h3>
-      Stack up to 12 independent photo layers with 18 blend modes, transparent PNG/WebP stickers with Drop Shadow, feathered brush masks, and full independent per-layer color grading.
+      Stack up to 12 independent photo layers with 18 blend modes, transparent PNG/WebP stickers with Drop Shadow, Flip H/V, Duplicate, feathered brush masks, and full independent per-layer color grading.
     </td>
   </tr>
   <tr>
@@ -94,8 +94,28 @@ A dedicated 100% offline darkroom, multi-layer compositor, and astro/HDR studio�
       O(1)-RAM multi-photo engine (2–50 photos): <b>Star Trails</b>, <b>Comet Trails</b>, <b>HDR Exposure Merge</b> (Mertens fusion), <b>Focus Stack</b> (Laplacian sharpness), <b>Night Denoise / Silky Water</b>, <b>Multi-Exposure</b>, and <b>Remove Crowds</b>.
     </td>
     <td width="50%" valign="top">
-      <h3>🎞️ Analog Film Stocks, Optics &amp; Local Masks</h3>
-      8 built-in analog film stocks (Portra 400, CineStill 800T, Classic Chrome, Kodak Gold 200, Velvia 50, Ilford HP5 &amp; more), custom <code>.cube</code> 3D LUTs, Halation, Bloom, Orton, Keystone/Lens Correction, Dodge/Burn, Luminosity masks, Spot Heal, and Batch Edit.
+      <h3>🎞️ 8 Analog Film Stocks &amp; .cube LUTs</h3>
+      Authentic built-in film stocks—Portra 400, CineStill 800T, Classic Chrome, Kodak Gold 200, Velvia 50, Ilford HP5 B&amp;W, Teal &amp; Amber Cine, and Silver B&amp;W Matte—plus custom <code>.cube</code> 3D LUT import.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>💡 Pro Optical Glow, Halation &amp; Detail</h3>
+      GPU FP16 Halation, Film Grain, Pro-Mist Bloom, Glamour Glow, Orton Effect, Starburst, Light Leak, Tilt-Shift, Prism CA, edge-preserving Smooth, Structure, Clarity, and Dehaze.
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎯 Local Masks, Dodge/Burn &amp; Spot Heal</h3>
+      Selective Brush, Linear Gradient, Radial Gradient, and Luminosity Range masks (<code>Highlights</code> / <code>Midtones</code> / <code>Shadows</code>) with Invert, 1-tap <b>Dodge / Burn / Sky Grad</b>, and <b>Spot Heal</b>.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📐 Perspective Keystone &amp; Lens Correction</h3>
+      Straighten architecture and fix wide-angle distortion with Vertical &amp; Horizontal Perspective Keystone and Barrel/Pincushion Lens Correction, alongside precision Crop &amp; Rotate.
+    </td>
+    <td width="50%" valign="top">
+      <h3>⚡ O(1)-RAM Batch Edit &amp; Studio Hub</h3>
+      Apply your active color, film, and optics recipe across 1–20 photos in one tap without memory spikes, paired with a clean Swiss-editorial darkroom workspace and 45-day full Pro trial.
     </td>
   </tr>
 </table>
@@ -166,7 +186,22 @@ A dedicated 100% offline darkroom, multi-layer compositor, and astro/HDR studio�
 
 ## How AloAva Compares
 
-| Feature | **AloAva v4.1.1** | CapCut | LumaFusion | VN Editor | Premiere Mobile |
+### 📷 AloAva Photo Studio vs. Mobile Photo Editors
+
+| Feature | **AloAva Photo Studio v1.5.1** | Lightroom Mobile | Snapseed | Picsart | Photoshop Express |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **100% Offline & Zero Account Required** | ✅ Local | ❌ Account/Cloud | ✅ Local | ❌ Account/Cloud | ❌ Account/Cloud |
+| **12-Layer Compositor + Per-Layer Full Grade** | ✅ 18 Blends | ❌ No Layers | ⚠️ 2-Photo Blend | 💰 Paid/Cloud | ⚠️ Basic |
+| **7-Mode Astro / HDR / Focus Stacker (2–50 Photos)** | ✅ Built-In | ⚠️ HDR Only | ❌ No | ❌ No | ❌ No |
+| **Bundled Offline AI Portrait & Auto-Blur Faces** | ✅ On-Device | 💰 Cloud/Pro | ⚠️ Basic | 💰 Cloud AI | 💰 Cloud AI |
+| **Custom `.cube` 3D LUTs & 8 Analog Film Stocks** | ✅ Included | ⚠️ Presets Only | ❌ No | ❌ No | ❌ No |
+| **Halation, Orton, Pro-Mist Bloom & Lens/Keystone** | ✅ Full Suite | ⚠️ Lens Only | ⚠️ Basic Glow | ❌ No | ⚠️ Basic |
+| **Selective Brush / Radial / Luminosity Masks + Spot Heal** | ✅ Included | 💰 Pro Plan | ⚠️ Basic | 💰 Pro Plan | 💰 Pro Plan |
+| **Full-Feature Trial (No Credit Card Required)** | ✅ 45 Days Free | ⚠️ 7-Day Card | ✅ Free | ⚠️ 7-Day Card | ⚠️ 7-Day Card |
+
+### 🎬 AloAva Video Editor vs. Mobile Video Editors
+
+| Feature | **AloAva Video v4.1.1** | CapCut | LumaFusion | VN Editor | Premiere Mobile |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **No Watermark on Free Tier** | ✅ Clean | ❌ Watermark | 💰 Paid App | ✅ Clean | ✅ Clean |
 | **100% On-Device AI (Captions/Cutout/Denoise)** | ✅ Local | ❌ Cloud | ⚠️ Limited | ❌ Cloud | ❌ Cloud |
@@ -178,7 +213,21 @@ A dedicated 100% offline darkroom, multi-layer compositor, and astro/HDR studio�
 
 ---
 
-## Native Engine Pipeline
+## Native Engine Pipelines
+
+### 📷 Photo Studio Darkroom & Compositing Pipeline
+
+```mermaid
+flowchart LR
+    A[Single Photo or 2-50 Stack Input] --> B[O1-RAM Astro / Mertens HDR / Focus Stacker]
+    C[Bundled ML Kit Face & Selfie AI] --> D[12-Layer Compositor & Local Masks]
+    B --> E[GPU FP16 Color, 8 Film Stocks & .cube 3D LUTs]
+    E --> D
+    D --> F[Optical Glow, Halation, Keystone & Lens Correction]
+    F --> G[Full-Res Export & O1-RAM Batch Apply]
+```
+
+### 🎬 Video Editor Native Pipeline
 
 ```mermaid
 flowchart LR
@@ -221,7 +270,7 @@ flowchart LR
 - **Video Editor Export:** Hardware `MediaCodec` H.264 (AVC) & H.265 (HEVC), up to 4K 60fps
 - **Video Editor Audio:** Google Oboe C++ DSP, 5-band parametric EQ, GTCRN neural speech denoiser, auto-ducking, `-14 LUFS` mastering, on-device voiceover
 - **Video Editor NLE Interchange:** OpenTimelineIO (`.otio`), CMX 3600 (`.edl`), Final Cut Pro (`.fcpxml`), and Rough-Cut JSON
-- **Photo Studio Engine:** GPU FP16 color pipeline, 12-layer compositor, 7-mode O(1)-RAM Astro/HDR/Focus stacker, `.cube` 3D LUTs, bundled offline ML Kit Face Detection & Selfie Segmentation
+- **Photo Studio Engine:** GPU FP16 color pipeline, 12-layer compositor (18 blend modes), 7-mode O(1)-RAM Astro/HDR/Focus stacker, 8 film stocks + `.cube` 3D LUTs, Perspective Keystone & Lens Distortion, bundled offline ML Kit Face Detection & Selfie Segmentation
 
 </details>
 
