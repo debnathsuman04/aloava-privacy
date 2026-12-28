@@ -14,8 +14,8 @@
     <img src="https://img.shields.io/badge/DOWNLOAD_VIDEO_EDITOR-v4.1.1_APK-F5A623?style=for-the-badge&logo=android&logoColor=black" alt="Download AloAva Video Editor v4.1.1 APK" height="44" />
   </a>
   &nbsp;&nbsp;
-  <a href="https://github.com/debnathsuman04/aloava-privacy/releases/download/photo-v1.5.1/AloAva-Photo-Studio-v1.5.1.apk">
-    <img src="https://img.shields.io/badge/DOWNLOAD_PHOTO_STUDIO-v1.5.1_APK-E86A33?style=for-the-badge&logo=android&logoColor=white" alt="Download AloAva Photo Studio v1.5.1 APK" height="44" />
+  <a href="https://github.com/debnathsuman04/aloava-privacy/releases/download/photo-v1.6.0/AloAva-Photo-Studio-v1.6.0.apk">
+    <img src="https://img.shields.io/badge/DOWNLOAD_PHOTO_STUDIO-v1.6.0_APK-E86A33?style=for-the-badge&logo=android&logoColor=white" alt="Download AloAva Photo Studio v1.6.0 APK" height="44" />
   </a>
 </p>
 
@@ -26,7 +26,7 @@
 </p>
 
 [![Latest Release](https://img.shields.io/github/v/release/debnathsuman04/aloava-privacy?style=flat-square&color=F5A623&label=Video%20Editor)](https://github.com/debnathsuman04/aloava-privacy/releases/latest)
-[![Photo Studio](https://img.shields.io/badge/Photo_Studio-v1.5.1-E86A33?style=flat-square)](https://github.com/debnathsuman04/aloava-privacy/releases/tag/photo-v1.5.1)
+[![Photo Studio](https://img.shields.io/badge/Photo_Studio-v1.6.0-E86A33?style=flat-square)](https://github.com/debnathsuman04/aloava-privacy/releases/tag/photo-v1.6.0)
 [![Downloads](https://img.shields.io/github/downloads/debnathsuman04/aloava-privacy/total?style=flat-square&color=00C896)](https://github.com/debnathsuman04/aloava-privacy/releases)
 [![Privacy](https://img.shields.io/badge/Media_Processing-100%25_On--Device-00C896?style=flat-square)](PRIVACY_POLICY.md)
 [![Android](https://img.shields.io/badge/Android-8.0%2B_(arm64_%7C_armv7)-3DDC84?style=flat-square&logo=android&logoColor=white)](https://github.com/debnathsuman04/aloava-privacy/releases)
@@ -46,7 +46,7 @@ Both apps are **completely separate Android packages**—they install **side-by-
 | App | Version | Size | What It Does | Direct Download |
 | :--- | :---: | :---: | :--- | :---: |
 | **🎬 AloAva Video Editor**<br /><sub>`com.suprastudios.aloava`</sub> | **v4.1.1** | ~165 MB | Multi-track C++17 / OpenGL ES 3.0 video editor, 3D planar tracking, optical-flow slow-mo, `-14 LUFS` audio & on-device AI | [![Download Video APK](https://img.shields.io/badge/Download_APK-v4.1.1-F5A623?style=for-the-badge&logo=android&logoColor=black)](https://github.com/debnathsuman04/aloava-privacy/releases/download/v4.1.1/AloAva-v4.1.1.apk)<br /><sub>[Release Notes](https://github.com/debnathsuman04/aloava-privacy/releases/latest)</sub> |
-| **📷 AloAva Photo Studio**<br /><sub>`com.suprastudios.aloavaphotostudio`</sub> | **v1.5.1** | ~38 MB | Darkroom color grading, 12-layer compositor, 7-mode Astro/HDR/Focus stacker, 8 film stocks, `.cube` LUTs & offline AI Portrait/Face Blur | [![Download Photo APK](https://img.shields.io/badge/Download_APK-v1.5.1-E86A33?style=for-the-badge&logo=android&logoColor=white)](https://github.com/debnathsuman04/aloava-privacy/releases/download/photo-v1.5.1/AloAva-Photo-Studio-v1.5.1.apk)<br /><sub>[Release Notes](https://github.com/debnathsuman04/aloava-privacy/releases/tag/photo-v1.5.1)</sub> |
+| **📷 AloAva Photo Studio**<br /><sub>`com.suprastudios.aloavaphotostudio`</sub> | **v1.6.0** | ~38 MB | Darkroom color grading, 12-layer compositor, 7-mode Astro/HDR/Focus stacker, 8 film stocks, `.cube` LUTs & offline AI Portrait/Face Blur | [![Download Photo APK](https://img.shields.io/badge/Download_APK-v1.6.0-E86A33?style=for-the-badge&logo=android&logoColor=white)](https://github.com/debnathsuman04/aloava-privacy/releases/download/photo-v1.6.0/AloAva-Photo-Studio-v1.6.0.apk)<br /><sub>[Release Notes](https://github.com/debnathsuman04/aloava-privacy/releases/tag/photo-v1.6.0)</sub> |
 
 </div>
 
@@ -73,7 +73,7 @@ AloAva takes a different route. Every frame, shader, audio bus, and AI model run
 
 ---
 
-## 📷 AloAva Photo Studio (v1.5.1)
+## 📷 AloAva Photo Studio (v1.6.0)
 
 A dedicated 100% offline darkroom, multi-layer compositor, and astro/HDR studio—**includes a 45-day full Pro trial** automatically on first launch.
 
@@ -188,7 +188,7 @@ A dedicated 100% offline darkroom, multi-layer compositor, and astro/HDR studio�
 
 ### 📷 AloAva Photo Studio vs. Mobile Photo Editors
 
-| Feature | **AloAva Photo Studio v1.5.1** | Lightroom Mobile | Snapseed | Picsart | Photoshop Express |
+| Feature | **AloAva Photo Studio v1.6.0** | Lightroom Mobile | Snapseed | Picsart | Photoshop Express |
 | :--- | :---: | :---: | :---: | :---: | :---: |
 | **100% Offline & Zero Account Required** | ✅ Local | ❌ Account/Cloud | ✅ Local | ❌ Account/Cloud | ❌ Account/Cloud |
 | **12-Layer Compositor + Per-Layer Full Grade** | ✅ 18 Blends | ❌ No Layers | ⚠️ 2-Photo Blend | 💰 Paid/Cloud | ⚠️ Basic |
@@ -245,14 +245,14 @@ flowchart LR
 ## Installation
 
 1. **AloAva Video Editor (Direct APK):** Tap **Download Video Editor v4.1.1 APK** above, or open [Latest Release](https://github.com/debnathsuman04/aloava-privacy/releases/latest) (Android 8.0+, `arm64-v8a` & `armeabi-v7a`).
-2. **AloAva Photo Studio (Direct APK):** Tap **Download Photo Studio v1.5.1 APK** above, or open [Photo Studio v1.5.1](https://github.com/debnathsuman04/aloava-privacy/releases/tag/photo-v1.5.1).
+2. **AloAva Photo Studio (Direct APK):** Tap **Download Photo Studio v1.6.0 APK** above, or open [Photo Studio v1.6.0](https://github.com/debnathsuman04/aloava-privacy/releases/tag/photo-v1.6.0).
 3. **Auto-Updates via Obtainium (Video Editor):** Tap **Get Video Editor on Obtainium** above, or add `https://github.com/debnathsuman04/aloava-privacy` in Obtainium.
 
 ---
 
 ## Recent Milestones
 
-- [x] **Photo Studio v1.5.1** — Polished Studio Hub, bundled offline ML Kit Face Detection (AI Portrait & 1-tap Auto-Blur All Faces), 12-layer compositor, 7-mode Astro/HDR/Focus stacker, 8 film stocks, Pro Optical Glow & Geometry suite
+- [x] **Photo Studio v1.6.0** — Polished Studio Hub, bundled offline ML Kit Face Detection (AI Portrait & 1-tap Auto-Blur All Faces), 12-layer compositor, 7-mode Astro/HDR/Focus stacker, 8 film stocks, Pro Optical Glow & Geometry suite
 - [x] **Video Editor v4.1.1** — Latest production release with full on-device ONNX AI suite, 3D Planar Tracking, 2-Pass GPU Optical Flow, Bezier Motion Curves, and export stability hardening
 - [x] **Video Editor v4.0.3** — Full on-device ONNX AI suite (GTCRN, Depth Anything V2, Beat This!, Silero VAD, Face-Track Blur), Custom GLSL transitions, FCPXML export
 - [x] **Video Editor v3.5.0** — 3D Planar Motion Tracking (C++ KLT + RANSAC), 2-Pass GPU Optical-Flow Slow-Mo, Offline AI Auto-Reframe
